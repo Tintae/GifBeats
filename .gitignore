@@ -6,3 +6,6 @@ build/
 /requirements.txt
 /GifBeats.spec
 /token.pickle
+
+# moviepy temp files
+*TEMP_MPY_*
